@@ -49,7 +49,7 @@ This Streamlit application provides a comprehensive suite of analytical tools or
 ## 📂 Repository Structure
 
 ```text
-├── Version4.py                 # Main Streamlit application script
+├── VanguardsAPP.py             # Main Streamlit application script
 ├── vanguard_tableau_final.csv  # Preprocessed experiment dataset
 ├── requirements.txt            # Python dependencies list
 └── README.md                   # Project documentation
@@ -61,8 +61,8 @@ This Streamlit application provides a comprehensive suite of analytical tools or
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/vanguard-ab-test-dashboard.git
-cd vanguard-ab-test-dashboard
+git clone https://github.com/pietrog-DA/Streamlit_project_final.git
+cd Streamlit_project_final
 ```
 
 ### 2. Create and Activate a Virtual Environment
@@ -77,15 +77,7 @@ venv\Scripts\activate
 ```
 
 ### 3. Install Dependencies
-Create a `requirements.txt` file containing:
-```text
-streamlit
-pandas
-numpy
-plotly
-scipy
-```
-Then run:
+The required packages (streamlit, pandas, numpy, plotly, scipy) are listed in `requirements.txt`:
 ```bash
 pip install -r requirements.txt
 ```
@@ -108,7 +100,6 @@ The dashboard will open automatically in your browser at `http://localhost:8501`
 
 ## 👤 Author
 
-* **Simonpietro Guido**
-* **Pariya Lakani**
-* **Yurii Slobodchukov**
-* Data Analytics Bootcamp Project
+* **Simonpietro Guido** – built this Streamlit dashboard
+* Team analysis with **Pariya Lakani** and **Yurii Slobodchukov** – full analysis in [vanguard-ab-test](https://github.com/pietrog-DA/vanguard-ab-test)
+* Ironhack Data Analytics Bootcamp, 2026
